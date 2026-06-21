@@ -1,6 +1,8 @@
 # Robust and Interpretable Credit Card Fraud Detection: A Systematic Evaluation of Machine Learning Models under Severe Class Imbalance
 
-This research work has been presented at 11th International Conference on Information and Communication Technology for Intelligent Systems, Bangkok, Thailand and 
+This research work has been presented at 11th International Conference on Information and Communication Technology for Intelligent Systems, Bangkok, Thailand and is to appear in SPRINGER-NATURE indexed conference proceedings.
+
+NOTE- In case of cloning the repository for research/ academic purposes, please cite the paper after publication.
 >Objective:
 
 To systematically evaluate machine learning models for fraud detection under severe class imbalance and demonstrate why accuracy alone is misleading for rare-event classification problems.
